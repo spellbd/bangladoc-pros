@@ -1,0 +1,5 @@
+{
+  "name": "BanglaDoc Pro",
+  "description": "An AppSource-ready Word Add-in for advanced Bangla spell checking and document structuring, featuring both online (Gemini API) and offline (IndexedDB) capabilities for a seamless user experience.",
+  "requestFramePermissions": []
+}
